@@ -1,0 +1,60 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.eddp</groupId>
+  <artifactId>edppmicroservicemodule</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <name>Archetype - edppmicroservicemodule</name>
+  <url>http://maven.apache.org</url>
+  <modules>
+    <module>platform-common</module>
+    <module>platform-security</module>
+    <module>platform-events</module>
+
+    <module>issuer/customer-service</module>
+    <module>issuer/card-service</module>
+    <module>issuer/authorization-service</module>
+    <module>issuer/account-service</module>
+    <module>issuer/key-management-service</module>
+
+    <module>transactions/transaction-service</module>
+    <module>transactions/ledger-service</module>
+    <module>transactions/routing-service</module>
+    <module>transactions/settlement-service</module>
+    <module>transactions/reconciliation-service</module>
+    <module>wallet</module>
+    <module>merchant</module>
+    <module>infra</module>
+    <module>issuer/customer-service</module>
+    <module>issuer/card-service</module>
+    <module>issuer/account-service</module>
+    <module>issuer/authorization-service</module>
+    <module>issuer/key-management-service</module>
+  </modules>
+  <properties>
+    <java.version>17</java.version>
+    <spring.boot.version>3.2.2</spring.boot.version>
+  </properties>
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-dependencies</artifactId>
+        <version>${spring.boot.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.springframework.boot</groupId>
+          <artifactId>spring-boot-maven-plugin</artifactId>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
+</project>
