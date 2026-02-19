@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: transaction-service
+
+  datasource:
+    url: jdbc:postgresql://${TXN_DB_HOST}:5432/txn_db
+    username: ${TXN_DB_USER}
+    password: ${TXN_DB_PASS}
+    hikari:
+      pool-name: TxnHikariPool
+      maximum-pool-size: 40
+      minimum-idle: 15
+      connection-timeout: 20000
+
+  flyway:
+    table: flyway_txn_history
